@@ -1,0 +1,1 @@
+This is just a bunch of predefiend sql operation objects for testing purposes. It is not needed for the actual library use

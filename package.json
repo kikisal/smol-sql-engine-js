@@ -1,0 +1,13 @@
+{
+  "name": "js-mysql-prototype",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start-pipe": "node main.js 2>&1 | code -"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
